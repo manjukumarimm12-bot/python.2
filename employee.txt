@@ -1,0 +1,9 @@
+Employee ID: 101
+Employee Name: irfan
+Department: Computer Science
+Salary: 25000
+
+Employee ID: 102
+Employee Name: arsath
+Department: IT
+Salary: 30000
